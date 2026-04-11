@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão de Risco de AVC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Previsão de Risco de AVC 🫀</h1>
+            <p>Preencha os dados do paciente para avaliar o risco de Acidente Vascular Cerebral</p>
+        </header>
+
+        <form id="stroke-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="gender">Gênero *</label>
+                    <select id="gender" required>
+                        <option value="">Selecione...</option>
+                        <option value="Male">Masculino</option>
+                        <option value="Female">Feminino</option>
+                        <option value="Other">Outro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Idade (anos) *</label>
+                    <input type="number" id="age" step="1" min="0" max="120" placeholder="Ex: 45" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hypertension">Hipertensão</label>
+                    <select id="hypertension">
+                        <option value="0">Não</option>
+                        <option value="1">Sim</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="heart_disease">Doença cardíaca</label>
+                    <select id="heart_disease">
+                        <option value="0">Não</option>
+                        <option value="1">Sim</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ever_married">Já foi ou é casado(a)? *</label>
+                    <select id="ever_married" required>
+                        <option value="">Selecione...</option>
+                        <option value="Yes">Sim</option>
+                        <option value="No">Não</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="work_type">Tipo de trabalho *</label>
+                    <select id="work_type" required>
+                        <option value="">Selecione...</option>
+                        <option value="Private">Setor Privado</option>
+                        <option value="Self-employed">Autônomo</option>
+                        <option value="Govt_job">Servidor Público</option>
+                        <option value="children">Criança</option>
+                        <option value="Never_worked">Nunca trabalhou</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="residence_type">Tipo de residência *</label>
+                    <select id="residence_type" required>
+                        <option value="">Selecione...</option>
+                        <option value="Urban">Urbana</option>
+                        <option value="Rural">Rural</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="avg_glucose_level">Glicose média (mg/dL) *</label>
+                    <input type="number" id="avg_glucose_level" step="0.1" min="0" max="300" placeholder="Ex: 95.5" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bmi">IMC (kg/m²)</label>
+                    <input type="number" id="bmi" step="0.1" min="0" max="80" placeholder="Ex: 24.5">
+                    <small>Opcional</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="smoking_status">Status de fumante *</label>
+                    <select id="smoking_status" required>
+                        <option value="">Selecione...</option>
+                        <option value="never smoked">Nunca fumou</option>
+                        <option value="formerly smoked">Ex-fumante</option>
+                        <option value="smokes">Fumante</option>
+                        <option value="Unknown">Desconhecido</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="button" id="reset-btn" class="btn btn-secondary">Limpar formulário</button>
+                <button type="button" id="predict-btn" class="btn btn-primary">Prever risco de AVC</button>
+            </div>
+        </form>
+
+        <div id="result-card" class="result-card hidden">
+            <h3>Resultado da Avaliação</h3>
+            <div class="result-content">
+                <p class="risk-message"></p>
+                <div class="risk-badge"></div>
+            </div>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Processando os dados...</p>
+        </div>
+
+        <footer>
+            <p>Modelo de Machine Learning treinado com dados de saúde e estilo de vida.</p>
+        </footer>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
