@@ -11,7 +11,7 @@ Notebook com as etapas do treinamento localizado nesse repositório em api/Machi
 Dataset utilizado: Uma cópia encontra-se localizada na raíz desse repositório. 
 
 
-##BACKEND
+## BACKEND
 
 API RESTful com Flask (micro-framework web em Python) que:
 - Carrega o modelo treinado para analisar novos dados
@@ -38,7 +38,18 @@ Após criado, ativar: source ./.venv/Scripts/activate)
 
 3. Executar a API: python app.py   ou    flask run --host 0.0.0.0 --port 5000
 
-##FRONTEND
+## FRONTEND
+
+Interface acessada por index.html onde:
+
+- O usuario pode preencher os campos necessários para a análise dos dados pelo modelo treinado e carregado no backend
+- Indicativo claro se os campos são obrigatórios ou não
+- A aplicação certifica-se de que todos os campos necessários estão preenchidos e se as entradadas correspondem ao padrão de cada campo
+- Em caso de erro no preenchimento, informa o usuário de como proceder para adequar a informação
+- Comunicação com o servidor para envio dos dados e recebimento da classificação
+- Informa o usuário a conclusão do modelo
+
+-  
 
 
 
