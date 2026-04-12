@@ -8,7 +8,7 @@ Modelo treinado usando a biblioteca Scikit-Learn em Python através dos algoritm
 - SVM
 
 Notebook com as etapas do treinamento localizado nesse repositório em api/MachineLearning/notebooks
-Dataset utilizado: Uma cópia encontra-se localizada na raíz desse repositório. 
+Uma cópia do dataset utilizado encontra-se localizada na raíz desse repositório (stroke-data.csv), mas também pode ser acessado através de link localizado no notebook. 
 
 
 ## BACKEND
@@ -49,7 +49,7 @@ Interface acessada por index.html onde:
 - Comunicação com o servidor para envio dos dados e recebimento da classificação
 - Informa o usuário a conclusão do modelo
 
--  
+  
 
 
 
