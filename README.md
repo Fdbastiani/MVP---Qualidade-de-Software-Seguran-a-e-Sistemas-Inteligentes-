@@ -10,6 +10,7 @@ Modelo treinado usando a biblioteca Scikit-Learn em Python através dos algoritm
 Notebook com as etapas do treinamento localizado nesse repositório em api/MachineLearning/notebooks
 Uma cópia do dataset utilizado encontra-se localizada na raíz desse repositório (stroke-data.csv), mas também pode ser acessado através de link localizado no notebook. 
 
+Um vídeo de apresentação da aplicação encontra-se em https://youtu.be/4IrP6pMqHiQ
 
 ## BACKEND
 
