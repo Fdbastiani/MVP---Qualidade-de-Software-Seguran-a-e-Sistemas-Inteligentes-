@@ -16,6 +16,7 @@ Uma cópia do dataset utilizado encontra-se localizada na raíz desse repositór
 API RESTful com Flask (micro-framework web em Python) que:
 - Carrega o modelo treinado para analisar novos dados
 - Testa o modelo automaticamente verificando se atinge as métricas mínimas estabelecidas
+- Caso o modelo não seja compatível com o desempenho desejado, o servidor não iniciará.
 - Recebe dados informados pelos usuários através de formulario no Frontend
 - Salva os dados recebidos em um banco com SQLAlchemy
 - Retorna para o Frontend o resultado da classificação pelo modelo
